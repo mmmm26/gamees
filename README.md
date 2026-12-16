@@ -1,5 +1,4 @@
-[Uploading index (11).html…]()
-<!DOCTYPE html>
+[index (12).html](https://github.com/user-attachments/files/36471573/index.12.html)[Uploading i<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gameshow – Inventions for the Classroom</title>
@@ -263,6 +262,206 @@ const DEF={
 "Only expensive devices help students learn English."
 ],
 "a": 2
+},
+{
+"q": "What is the main function of a smartphone?",
+"o": [
+"To clean the house.",
+"To communicate and access the Internet.",
+"To wash clothes.",
+"To cook food."
+],
+"a": 1
+},
+{
+"q": "Which of the following is a benefit of smartphones?",
+"o": [
+"They help people communicate quickly.",
+"They make people do more housework.",
+"They use more paper.",
+"They make studying more difficult."
+],
+"a": 0
+},
+{
+"q": "What can users do by installing applications on smartphones?",
+"o": [
+"Only make phone calls.",
+"Only listen to music.",
+"Learn languages, play games and communicate.",
+"Repair other electronic devices."
+],
+"a": 2
+},
+{
+"q": "What is an iPad?",
+"o": [
+"A household appliance.",
+"A tablet computer.",
+"A cleaning device.",
+"A musical instrument."
+],
+"a": 1
+},
+{
+"q": "Why is an iPad useful for students?",
+"o": [
+"It helps them clean classrooms.",
+"It helps them repair computers.",
+"It helps them read e-books and study online.",
+"It helps them cook meals."
+],
+"a": 2
+},
+{
+"q": "Which feature makes an iPad convenient to carry?",
+"o": [
+"Its large size and heavy weight.",
+"Its portability and lightweight design.",
+"Its complicated installation.",
+"Its need for a large desk."
+],
+"a": 1
+},
+{
+"q": "What is the main function of a vacuum cleaner?",
+"o": [
+"To store information.",
+"To display images.",
+"To remove dust and dirt.",
+"To communicate with people."
+],
+"a": 2
+},
+{
+"q": "How does a vacuum cleaner benefit people?",
+"o": [
+"It helps save time and effort when cleaning.",
+"It helps people access the Internet.",
+"It helps people store documents.",
+"It helps people make video calls."
+],
+"a": 0
+},
+{
+"q": "Which of the following is a suitable place to use a vacuum cleaner?",
+"o": [
+"On a computer screen.",
+"On a smartphone display.",
+"On a laptop keyboard.",
+"On carpets and floors."
+],
+"a": 3
+},
+{
+"q": "What can people use a laptop for?",
+"o": [
+"Cleaning floors.",
+"Studying, working and storing information.",
+"Washing dishes.",
+"Removing dust from carpets."
+],
+"a": 1
+},
+{
+"q": "What is one advantage of a laptop compared to a desktop computer?",
+"o": [
+"It is easier to carry from place to place.",
+"It does not need software.",
+"It can clean the house.",
+"It never needs charging."
+],
+"a": 0
+},
+{
+"q": "What is the function of storage space in a laptop?",
+"o": [
+"To clean the keyboard.",
+"To charge the battery.",
+"To save files, photos and documents.",
+"To make video calls."
+],
+"a": 2
+},
+{
+"q": "What can people use a smartphone camera for?",
+"o": [
+"To clean dirty floors.",
+"To take photos and record videos.",
+"To store clothes.",
+"To charge other devices."
+],
+"a": 1
+},
+{
+"q": "Why should people charge their smartphones regularly?",
+"o": [
+"To increase their screen size.",
+"To install more hardware.",
+"To keep the battery working.",
+"To improve the camera."
+],
+"a": 2
+},
+{
+"q": "Which activity is NOT a common use of an iPad?",
+"o": [
+"Reading e-books.",
+"Watching educational videos.",
+"Attending online classes.",
+"Removing dust from furniture."
+],
+"a": 3
+},
+{
+"q": "What makes an iPad useful for entertainment?",
+"o": [
+"Its ability to display movies, music and games.",
+"Its ability to wash clothes.",
+"Its ability to remove stains.",
+"Its ability to repair computers."
+],
+"a": 0
+},
+{
+"q": "Which part of a vacuum cleaner helps collect dust and dirt?",
+"o": [
+"The camera.",
+"The keyboard.",
+"The suction system.",
+"The display."
+],
+"a": 2
+},
+{
+"q": "What is one advantage of a modern cordless vacuum cleaner?",
+"o": [
+"It can access the Internet.",
+"It is easier to move around without a power cord.",
+"It can store digital documents.",
+"It can make phone calls."
+],
+"a": 1
+},
+{
+"q": "Which component is important for a laptop to process information?",
+"o": [
+"A vacuum bag.",
+"A camera lens.",
+"A cleaning brush.",
+"A processor."
+],
+"a": 3
+},
+{
+"q": "Why is storage space important in a laptop?",
+"o": [
+"It helps users save files, pictures and videos.",
+"It helps users clean their rooms.",
+"It makes the laptop lighter.",
+"It helps the laptop wash clothes."
+],
+"a": 0
 }
 ],
 "r2": [
@@ -598,3 +797,4 @@ if(!room)landing();else if(role==='admin')admin();else player();
 if(room)useFB?fdb.ref('.info/connected').on('value',x=>net('Phòng '+room+' · '+(x.val()?'🟢 Online – đã kết nối Firebase':'🔴 Chưa kết nối Firebase'+(FIREBASE_CONFIG.databaseURL?'':' – config THIẾU databaseURL')))):net('Phòng '+room+' · 🟡 OFFLINE – chưa nối Firebase, máy khác sẽ KHÔNG kết nối được');
 </script>
 </body></html>
+ndex (12).html…]()
